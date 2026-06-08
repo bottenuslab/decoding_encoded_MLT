@@ -4,7 +4,7 @@ Decode simultaneous focused beams creating a multi-line transmit (MLT) sequence 
 
 This code is based on the algorithm proposed in:
 
-> Eshkalak, N. J., Cassidy, C., Jone, P., Bottenus, N. Phase Linear Encoding in Multi-Line Transmit Imaging: Towards Crosstalk Artifact Removal. (Under Review)
+> Eshkalak, N. J., Cassidy, C., Jone, P., Bottenus, N. "Phase Linear Encoding in Multi-Line Transmit Imaging: Towards Crosstalk Artifact Removal." Ultrasonics (2026) (https://doi.org/10.1016/j.ultras.2026.108180)
 
 
 # Sample results
